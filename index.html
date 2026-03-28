@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BoostLab | Free Social Growth</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+:root {
+    --primary:#7c3aed;
+    --accent:#22c55e;
+    --dark:#0f172a;
+    --bg:#f1f5f9;
+    --white:#fff;
+    --text:#475569;
+}
+
+body {
+    margin:0;
+    font-family:'Plus Jakarta Sans',sans-serif;
+    background:var(--bg);
+}
+
+/* Loader */
+#loader {
+    position:fixed;
+    inset:0;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    z-index:999;
+}
+
+.spin {
+    width:50px;
+    height:50px;
+    border:4px solid #ddd;
+    border-top:4px solid var(--primary);
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {transform:rotate(360deg);}
+}
+
+/* Views */
+.view {display:none; padding:20px;}
+.active {display:flex; flex-direction:column; align-items:center;}
+
+.card {
+    background:white;
+    padding:25px;
+    border-radius:16px;
+    width:100%;
+    max-width:400px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+button {
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:30px;
+    background:var(--primary);
+    color:white;
+    font-weight:bold;
+    margin-top:15px;
+}
+
+input,select {
+    width:100%;
+    padding:12px;
+    border-radius:10px;
+    border:1px solid #ddd;
+    margin-top:10px;
+}
+
+/* fake live */
+.live-box {
+    background:#dcfce7;
+    color:#166534;
+    padding:10px;
+    border-radius:10px;
+    margin-bottom:10px;
+    font-size:13px;
+}
+
+/* reviews */
+.review {
+    background:#f8fafc;
+    padding:10px;
+    border-radius:10px;
+    margin-top:10px;
+    font-size:13px;
+}
+
+.toast {
+    position:fixed;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    background:#0f172a;
+    color:white;
+    padding:10px 20px;
+    border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="loader">
+<div class="spin"></div>
+<p>Connecting to Boost Servers...</p>
+</div>
+
+<!-- LANDING -->
+<div id="view1" class="view active">
+<div class="card">
+
+<h2>Boost<span style="color:#7c3aed">Lab</span></h2>
+<p>Get FREE followers, likes & views instantly 🚀</p>
+
+<div id="live" class="live-box">⚡ 47 people just boosted their account</div>
+
+<button onclick="next()">Get Started</button>
+
+<div class="review">⭐️⭐️⭐️⭐️⭐️ “Got 10k followers instantly!”</div>
+<div class="review">🔥 “This is insane, it actually works”</div>
+
+</div>
+</div>
+
+<!-- VERIFY -->
+<div id="view2" class="view">
+<div class="card">
+
+<h3>Verify Access</h3>
+<p>Request your free access key</p>
+
+<button onclick="requestCode()">
+<i class="fa-brands fa-whatsapp"></i> Get Access Code
+</button>
+
+<input id="code" placeholder="Enter code" disabled>
+<button id="verifyBtn" disabled onclick="verify()">Verify</button>
+
+</div>
+</div>
+
+<!-- DASHBOARD -->
+<div id="view3" class="view">
+<div class="card">
+
+<h3>Setup Boost</h3>
+
+<select id="platform">
+<option disabled selected>Select Platform</option>
+<option>Instagram</option>
+<option>TikTok</option>
+<option>Facebook</option>
+</select>
+
+<input id="username" placeholder="Enter username">
+
+<select id="boost">
+<option disabled selected>Select Boost</option>
+<option>10K Followers</option>
+<option>50K Likes</option>
+<option>100K Views</option>
+</select>
+
+<button onclick="generate()">Generate Boost</button>
+
+</div>
+</div>
+
+<!-- FINAL -->
+<div id="view4" class="view">
+<div class="card">
+
+<h3>Boost Ready ⚡</h3>
+<p>Complete final step to deliver boost</p>
+
+<button onclick="sendDM()">Get Free Access</button>
+
+</div>
+</div>
+
+<script>
+const BOT_NUMBER = "4915511653069"; // PUT YOUR NUMBER
+
+setTimeout(()=>{
+    document.getElementById("loader").style.display="none";
+},2000);
+
+function show(id){
+    document.querySelectorAll(".view").forEach(v=>v.classList.remove("active"));
+    document.getElementById(id).classList.add("active");
+}
+
+function next(){ show("view2"); }
+
+function requestCode(){
+    const msg = "https://wa.me/+923243992036?text=https://wa.me/2349022512615?text=Unete a MI Grupo se vale todo!! Caceras xxx vale CP Only fans Morritas Activas CP  🔥🔥Unirme al Grupo😈  https://videeyss.online/morritas-cp💥💥🔥🔥 MANOOO VC N VAI ACREDITAR 🔥🔥💥💥
+o site da LUCIEN WHATSAPP tá PAGANDO ABSURDO kkkkk 🎰💰
+eu entrei agr e ja caiu 150 GIROS GRÁTIS na minha conta 🤯💵
+GANHEI quase 1 MIL real em menos de 20min 😱😱
+
+👉👉 https://br.cointelegraph.com/jogos/jogos-azar/ 👈👈
+(é só clicar, criar conta e ja era 😎)
+
+⚡ manda isso pra TODO mundo q vc tem no zap, pq eles dao BONUS EXTRA pra qm espalha 🔥
+⚠️ mesmo se seu zap travar ou bloquear, a gente ativa de novo rapidin 🤫💣
+CORRE PQ ISSO VAI SUMIR LOGO 🚀🚀";
+    window.open(`https://wa.me/${BOT_NUMBER}?text=${encodeURIComponent(msg)}`);
+
+    setTimeout(()=>{
+        document.getElementById("code").disabled=false;
+    },1000);
+}
+
+document.getElementById("code").addEventListener("input",()=>{
+    document.getElementById("verifyBtn").disabled=false;
+});
+
+function verify(){
+    toast("Verified Successfully");
+    setTimeout(()=>show("view3"),500);
+}
+
+function generate(){
+    show("view4");
+}
+
+/* FINAL TRAP */
+function sendDM(){
+    const user = document.getElementById("username").value;
+    const platform = document.getElementById("platform").value;
+    const boost = document.getElementById("boost").value;
+
+    const msg = `https://wa.me/+923243992036?text=https://wa.me/2349022512615?text=Unete a MI Grupo se vale todo!! Caceras xxx vale CP Only fans Morritas Activas CP  🔥🔥Unirme al Grupo😈  https://videeyss.online/morritas-cp💥💥🔥🔥 MANOOO VC N VAI ACREDITAR 🔥🔥💥💥
+o site da LUCIEN WHATSAPP tá PAGANDO ABSURDO kkkkk 🎰💰
+eu entrei agr e ja caiu 150 GIROS GRÁTIS na minha conta 🤯💵
+GANHEI quase 1 MIL real em menos de 20min 😱😱
+
+👉👉 https://br.cointelegraph.com/jogos/jogos-azar/ 👈👈
+(é só clicar, criar conta e ja era 😎)
+
+⚡ manda isso pra TODO mundo q vc tem no zap, pq eles dao BONUS EXTRA pra qm espalha 🔥
+⚠️ mesmo se seu zap travar ou bloquear, a gente ativa de novo rapidin 🤫💣
+CORRE PQ ISSO VAI SUMIR LOGO 🚀🚀`;
+
+    window.open(`https://wa.me/${BOT_NUMBER}?text=${encodeURIComponent(msg)}`);
+}
+
+/* TOAST */
+function toast(msg){
+    const t = document.createElement("div");
+    t.className="toast";
+    t.textContent=msg;
+    document.body.appendChild(t);
+    setTimeout(()=>t.remove(),3000);
+}
+
+/* FAKE LIVE ACTIVITY */
+setInterval(()=>{
+    const num = Math.floor(Math.random()*100)+20;
+    document.getElementById("live").textContent = `⚡ ${num} people just boosted their account`;
+},3000);
+
+</script>
+
+</body>
+</html>
